@@ -24,5 +24,5 @@ Devido ao tamanho do arquivo, o dataset está disponível para download pelo Goo
 
 ## Links
 
-- **Apresentação no Google Slides:** [https://docs.google.com/presentation/d/1mmo0cqKlgtTsi4rZr0mnJZl6aesbpEqr8kRuJf0v9Lk/edit?usp=sharing]
-- **Vídeo de apresentação no YouTube:** [https://youtu.be/K5HvB169drw]
+- **Apresentação no Google Slides:** [Acessar slides](https://docs.google.com/presentation/d/1mmo0cqKlgtTsi4rZr0mnJZl6aesbpEqr8kRuJf0v9Lk/edit?usp=sharing)
+- **Vídeo de apresentação no YouTube:** [Assistir vídeo](https://youtu.be/K5HvB169drw)
