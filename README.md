@@ -2,6 +2,12 @@
 
 Projeto acadêmico de visão computacional desenvolvido na Universidade Federal de Santa Catarina (UFSC), utilizando YOLOv8n para detectar armas de fogo e facas em imagens.
 
+## Integrantes
+
+- Isabela Rodrigues Serafim Kaiber
+- Maria Eduarda Teixeira Costa
+- Sofia Gazolla da Costa Silva
+
 ## Materiais do projeto
 
 Neste repositório estão disponíveis o dataset final, os códigos utilizados na preparação dos dados, no treinamento e na avaliação do modelo, o checkpoint da rede neural (`best.pt`), a declaração de uso de inteligência artificial (`declaracaoIA.md`), o relatório, o pôster e a apresentação desenvolvidos para o trabalho.
@@ -20,5 +26,3 @@ Devido ao tamanho do arquivo, o dataset está disponível para download pelo Goo
 
 - **Apresentação no Google Slides:** [https://docs.google.com/presentation/d/1mmo0cqKlgtTsi4rZr0mnJZl6aesbpEqr8kRuJf0v9Lk/edit?usp=sharing]
 - **Vídeo de apresentação no YouTube:** [https://youtu.be/K5HvB169drw]
-
-subir o poster e o relatório aqui também 
